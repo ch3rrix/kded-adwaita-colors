@@ -1,0 +1,9 @@
+{
+    "KPlugin": {
+        "Name": "Adwaita Colors",
+        "Description": "Makes libadwaita applications use the Plasma color scheme (backport of kde-gtk-config!146)"
+    },
+    "X-KDE-Kded-autoload": true,
+    "X-KDE-Kded-load-on-demand": false,
+    "X-KDE-Kded-phase": 1
+}

@@ -1,0 +1,12 @@
+# CMake build directory (build.sh)
+/build/
+build-*/
+
+# CMake/IDE leftovers
+CMakeLists.txt.user*
+compile_commands.json
+.cache/
+.vscode/
+.idea/
+*.swp
+*~
